@@ -15,13 +15,22 @@ Each data in a category is a metatable, with properties:
 
 `On client: {Value = dataValue,Public = createInstance or false}; `
 
+Value is the value of the data
+
+Public means that there is an instance of this data in the player instance.
+You can find supported types in the [:createData() method](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playercreatedatadataname-stringdatavalue-anydatacategory-stringsavedata-booleancreateinstance-booleanordereddata-boolean)
+
 ## Create Data
 To create Data you use the `createData` Method
 
-`local Money = Player:createData("Money",0,"Stats",false,true,false)`
+On server: `local Money = Player:createData("Money",0,"Stats",saveDataBool,publicDataBool,orderedDataBool)`
+
+On client: `local Money = Player:createData("Money",0,"Stats",publicDataBool)`
 
 Money is a metatable with the properties from above.
 You dont actually need any of these properties except for `.Value`
+
+
 
 ## Read Data
 `print(Money.Value) --Output = 0`
