@@ -1,5 +1,12 @@
-
-### Test
+# Player:Kill()
+Kills the Player
+***
+# Player:Damage(Damage: number)
+Deals `Damage` to the Player
+***
+# Player:Teleport(Target)
+`Target` can be: `Vector3` | `CFrame` | `playerClass`
+***
 # Player:getFriendsOnline()
 ***
 
