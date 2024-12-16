@@ -16,3 +16,88 @@ As you can see, there is no difference between this module and the roblox player
 Syntax: Roblox player service: `.PlayerAdded`, ezPlayers: `.playerAdded`
 
 Player Parameter: Roblox player service: `Player: Player`, ezPlayers: `Player: table` ([playerClass](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Class))
+
+## Create,Load & Edit Data
+We have following scenario: 
+
+We want to save the player wins, and we also want to store it in an ordered datastore so we can create a global leaderboard
+
+We also want coins, that save
+
+Then we also want some position data, that does not safe, and we want a instance of it in the player.
+
+And we want data that stores the player deaths, but we dont want to save it.
+Example how to use the .Died signal here::::::HERRRREEEE:::
+
+### Create & Load Data
+```
+local Players = require(script.Parent.ezPlayersServer); --ezPlayersServer Module Script
+Players.playerAdded:Connect(function(Player) --Assign a function to the playerAdded signal
+	--Creating Data--
+	-- :createData(dataName,dataValue,dataCategory,saveData,createInstance,orderedData)
+	local Wins = Player:createData("Wins",0,"Stats",true,false,true);
+	--We want the wins to save, and also save them extra in an ordered datastore
+	
+	local Coins = Player:createData("Coins",0,"Stats",true,false,false);
+	--We want the coins to save only
+	
+	local Deaths = Player:createData("Deaths",0,"Stats",false,false,false);
+	--We dont want to save the deaths
+	
+	local somePosition = Player:createData("somePos",Vector3.new(),"Stats",false,true,false);
+	--We dont want this position to save, but we want an instance of it
+	
+	--Load Data--
+	--Now since we created all important data we can load it, if the player has already some data saved--
+	Player:loadData()
+end)
+```
+
+### Editing Data
+```
+local Players = require(script.Parent.ezPlayersServer); --ezPlayersServer Module Script
+Players.playerAdded:Connect(function(Player) --Assign a function to the playerAdded signal
+	--Creating Data--
+	-- :createData(dataName,dataValue,dataCategory,saveData,createInstance,orderedData)
+	local Wins = Player:createData("Wins",0,"Stats",true,false,true);
+	--We want the wins to save, and also save them extra in an ordered datastore
+	
+	local Coins = Player:createData("Coins",0,"Stats",true,false,false);
+	--We want the coins to save only
+	
+	local Deaths = Player:createData("Deaths",0,"Stats",false,false,false);
+	--We dont want to save the deaths
+	
+	local somePosition = Player:createData("somePos",Vector3.new(),"Stats",false,true,false);
+	--We dont want this position to save, but we want an instance of it
+	
+	--Load Data--
+	--Now since we created all important data we can load it, if the player has already some data saved--
+	Player:loadData()
+	
+	--Add Wins--
+	print(Wins()) --Output: 0 (if there was no saved data before)
+	print(Wins.Value) --The same as the line above
+	addWin(Player) --Add +1
+	print(Wins()) --Output 1 (if it was 0 before)
+	print(Wins.Value) --The same as the line above
+	--You can also output a value using .Value (example: Wins.Value), but calling it also works
+	--Add Deaths--
+	Player.Died:Connect(function()
+		Deaths += 1;
+		--Or you can use: Deaths.Value += 1;
+		print(Deaths())
+	end)
+	
+end)
+
+function addWin(Player) --This is just a test function, to simulate a player win, the parameter is a ezPlayers player class, if you have a player instance you can convert it
+	local Wins = Player:getData("Wins","Stats")
+	Wins += 1;
+	--Or you can use: Wins = Player.Data.Stats.Wins
+	--Wins.Value += 1;
+end
+```
+
+## Converting a Player instance into a ezPlayers player class
+
