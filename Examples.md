@@ -91,7 +91,8 @@ Players.playerAdded:Connect(function(Player) --Assign a function to the playerAd
 	
 end)
 
-function addWin(Player) --This is just a test function, to simulate a player win, the parameter is a ezPlayers player class, if you have a player instance you can convert it
+function addWin(Player) 
+--This is just a test function, to simulate a player win, the parameter is an ezPlayers player class, if you have a player instance you can convert it
 	local Wins = Player:getData("Wins","Stats")
 	Wins += 1;
 	--Or you can use: Wins = Player.Data.Stats.Wins
@@ -100,4 +101,6 @@ end
 ```
 
 ## Converting a Player instance into a ezPlayers player class
+Just in case you have a player instance (`Player: Player`) you can convert the instance into an ezPlayers player class using the service method [:getPlayerClass(Player: Player)](https://github.com/byte-studios-official/ezPlayers/wiki/Service-Methods#servicegetplayerclassplayer-player)
 
+If it returns nil, it means the class has not been created yet
