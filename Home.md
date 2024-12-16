@@ -15,10 +15,14 @@ Each data in a category is a metatable, with properties:
 
 `On client: {Value = dataValue,Public = createInstance or false}; `
 
-Value is the value of the data
+`Value`: The value of the data
 
-Public means that there is an instance of this data in the player instance.
+`Public`: If true it means that there is an instance of this data in the player instance.
 You can find supported types in the [:createData() method](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playercreatedatadataname-stringdatavalue-anydatacategory-stringsavedata-booleancreateinstance-booleanordereddata-boolean)
+
+`Save`: if set to true the data will save
+
+`orderedData`: if set to true and `Save` is set to true, the data will also safe EXTRA in an ordered data store
 
 ## Create Data
 To create Data you use the `createData` Method
@@ -63,6 +67,25 @@ or
 this wont work:
 `if Money == 0 then ...`
 
+## Loading Data
+This has to be done on server.
+use the [player:loadData()](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playerloaddata) method, to load the player data.
+This will loop trough EACH dataCategory, and will check what data is marked to save `(Save is true)`
 
+## Datastore
+The used datastore is the `dataCategory` (`:GetDataStore(dataCategory)`)
+
+The used key is the `player.userId`
+
+It saved the data in tables like this:
+
+`dataCategory = {dataName1 = value,dataName2 = value,dataName3 = value}`
+
+## Ordered Datastore
+This is a bit different than normal data saving.
+Keep in mind that if you set the `orderedData` boolean at data creation to true, it WILL STILL SAFE NORMALY, and ALSO SAFE **EXTRA** IN AN ORDERED DATASTORE.
+
+The used datastore is the `dataCategory#dataName` (`:GetOrderedDataStore(dataCategory.."#"..dataName) `)
+The used key is the `player.userId`
 
 # Moderation Log
