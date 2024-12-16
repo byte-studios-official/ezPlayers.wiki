@@ -103,12 +103,14 @@ function addWin(Player)
 end
 ```
 
+### Saving Data
+Data does automaticly safe when the player leaves, but you can also use [player:saveData()](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playersavedata) to save it
+
 ## Converting a Player instance into a ezPlayers player class
 Just in case you have a player instance (`Player: Player`) you can convert the instance into an ezPlayers player class using the service method [:getPlayerClass(Player: Player)](https://github.com/byte-studios-official/ezPlayers/wiki/Service-Methods#servicegetplayerclassplayer-player)
 
 If it returns nil, it means the class has not been created yet
 
-## Saving Data
-Data does automaticly safe when the player leaves, but you can also use [player:saveData()](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playersavedata) to save it
+
 
 
