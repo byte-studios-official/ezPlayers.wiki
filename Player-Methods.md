@@ -3,7 +3,9 @@
 ***
 ## Player:getData(dataName: string,dataCategory: string)
 `dataName: string`: Name of the data
+
 `dataCategory: string`: The `dataCategory` where to search for the `dataName`
+
 ***
 ## Player:setData(dataName: string,newData: any,dataCategory: string)
 `dataName: string`: Name of the data to set
