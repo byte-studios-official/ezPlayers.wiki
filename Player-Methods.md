@@ -1,5 +1,28 @@
 # Data Methods
 ## Player:createData(dataName: string,dataValue: any,dataCategory: string,saveData: boolean,publicData: boolean,orderedData: boolean)
+`dataName: string`: Name of the data to create
+
+`dataValue: any`: The value of the data
+
+`dataCategory: string`: The `dataCategory` where the data will be created
+
+`saveData: boolean`: if true, the data will save
+
+`createInstance: boolean`: if true, a folder named by the dataCategory inside the `player.instance` will be created (if not existing already)
+And a new Value Instance will be created, named by the dataName.
+
+`orderedData: boolean`: if true, the data will also save in an ordered datastore
+
+
+`createInstance` Supported Data Types:
+`Ray`,`Vector3`,`Vector2`,`CFrame`,`Instance`,`Color3`,`String`,`Boolean`,`Number`,`Vector`
+
+Other data types will not work with if this parameter is set to true!
+
+`orderedData`:
+This will only work if `saveData` is set to true.
+The data will save normal, but will **ALSO SAFE IN AN EXTRA ORDERED DATASTORE**
+Read more here:
 ***
 ## Player:getData(dataName: string,dataCategory: string)
 `dataName: string`: Name of the data
@@ -15,7 +38,9 @@
 `dataCategory: string`: Name of the category, which contains dataName.
 
 If you data is public, make sure the newData has the same type.
+
 Example: Your public data is a vector3, and your newData is a number - This will not work
+
 Example: Your public data is a vector3, and your newData is also a vector3 - This will work
 ***
 ## Player:removeData(dataName: string,dataCategory: string)
@@ -27,7 +52,9 @@ This does NOT delete any saved data from the datastore.
 ***
 ## Player:loadData()
 Loads the player data.
+
 Call this, after you created the player data.
+
 This will loop trough each `dataCategory`, and load all data which has `saveData` set to `true`
 ***
 ## Player:saveData()
