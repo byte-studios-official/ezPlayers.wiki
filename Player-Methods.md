@@ -58,8 +58,7 @@ Call this, after you created the player data.
 This will loop trough each `dataCategory`, and load all data which has `saveData` set to `true`
 ***
 ## Player:saveData()
-***
-
+This will safe all user data, which has saving set to true
 ***
 # Moderation Methods
 ## Player:Kick(kickMessage: string,saveInModerationLog: boolean)
