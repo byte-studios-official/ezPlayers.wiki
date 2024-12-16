@@ -1,0 +1,1 @@
+Instead of using the player instance, the library uses a **player class**, which is a table
