@@ -1,4 +1,4 @@
-# Data Methods
+**# Data Methods**
 ## Player:createData(dataName: string,dataValue: any,dataCategory: string,saveData: boolean,publicData: boolean,orderedData: boolean)
 `server only`
 
