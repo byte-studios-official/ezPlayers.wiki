@@ -116,6 +116,10 @@ Deals `Damage` to the Player
 ## Player:Teleport(Target)
 `Target` can be: `Vector3` | `CFrame` | `playerClass`
 ***
+# Other Methods
+## Player:getPing()
+Returns the isolated network latency of the [Player](https://create.roblox.com/docs/reference/engine/classes/Player) in seconds.
+***
 # Roblox Default Methods
 ***
 ## Player:getFriendsOnline()
