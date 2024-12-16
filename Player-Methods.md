@@ -1,5 +1,7 @@
 # Data Methods
 ## Player:createData(dataName: string,dataValue: any,dataCategory: string,saveData: boolean,publicData: boolean,orderedData: boolean)
+`server only`
+
 `dataName: string`: Name of the data to create
 
 `dataValue: any`: The value of the data
@@ -30,6 +32,11 @@ Read more here:
 `dataCategory: string`: The `dataCategory` where to search for the `dataName`
 
 ***
+## Player:createData(dataName: string,dataValue: any,dataCategory: string,publicData: boolean)
+`client only`
+
+The same as the server version, but with `orderedData` and `saveData` parameters removed
+***
 ## Player:setData(dataName: string,newData: any,dataCategory: string)
 `dataName: string`: Name of the data to set
 
@@ -51,6 +58,8 @@ Example: Your public data is a vector3, and your newData is also a vector3 - Thi
 This does NOT delete any saved data from the datastore.
 ***
 ## Player:loadData()
+`server only`
+
 Loads the player data.
 
 Call this, after you created the player data.
@@ -58,6 +67,8 @@ Call this, after you created the player data.
 This will loop trough each `dataCategory`, and load all data which has `saveData` set to `true`
 ***
 ## Player:saveData()
+`server only`
+
 This will safe all user data, which has saving set to true
 ***
 # Moderation Methods
