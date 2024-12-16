@@ -29,6 +29,10 @@ Players get automaticly banned after a specific amount of warnings (you can chan
 
 `kickMessage: string`: the kick message, if `kickPlayer: boolean` is true, if this message is nil, it uses the default `warnKickMessage` from the config.
 ***
+## Player:getModerationLog()
+Returns a table: `{Warnings = X: number,Bans = X: number,Kicks = X: number}`
+Example: if a player got warned 3 times it shows 3 warnings (table.Warnings), if a player got banned 2 times it shows 2 (table.Bans) etc.
+***
 # Methods that interact with the Character & Humanoid
 ## Player:Kill()
 Kills the Player
