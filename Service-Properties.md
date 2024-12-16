@@ -15,3 +15,12 @@ Indicates whether or not bubble chat is enabled
 ***
 # Service.classicChat (boolean)
 Indicates whether or not classic chat is enabled
+***
+# Service.LocalPlayer (player instance)
+`client only`
+Refers to the [Player](https://create.roblox.com/docs/reference/engine/classes/Player) whose client is running the experience
+***
+# Service.Client (player instance)
+`client only`
+Refers to the [Player](https://create.roblox.com/docs/reference/engine/classes/Player) whose client is running the experience
+***
