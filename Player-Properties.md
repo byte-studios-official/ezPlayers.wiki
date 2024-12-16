@@ -41,6 +41,14 @@ A container object that holds a player's inventory
 
 [Read more](https://create.roblox.com/docs/reference/engine/classes/Backpack)
 ***
+# Player.playerGui
+[PlayerGui](https://create.roblox.com/docs/reference/engine/classes/PlayerGui) is a container that holds a player's UI.
+***
+# Player.playerScripts
+`client only`
+
+[Read more](https://create.roblox.com/docs/reference/engine/classes/PlayerScripts)
+***
 # Player.membershipType
 [Read more](https://create.roblox.com/docs/reference/engine/classes/Player#MembershipType)
 ***
