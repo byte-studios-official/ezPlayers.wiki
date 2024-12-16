@@ -7,34 +7,35 @@ Deals `Damage` to the Player
 # Player:Teleport(Target)
 `Target` can be: `Vector3` | `CFrame` | `playerClass`
 ***
-# Player:getFriendsOnline()
+# Roblox Default Methods
+***
+## Player:getFriendsOnline()
+***
+## Player:hasAppearanceLoaded()
 ***
 
-# Player:hasAppearanceLoaded()
+## Player:distanceFromCharacter(Point: Vector3)
 ***
 
-# Player:distanceFromCharacter(Point: Vector3)
+## Player:clearCharacterAppearance()
 ***
 
-# Player:clearCharacterAppearance()
+## Player:isInGroup(groupId: number)
 ***
 
-# Player:isInGroup(groupId: number)
+## Player:getRankInGroup(groupId: number)
 ***
 
-# Player:getRankInGroup(groupId: number)
+## Player:getRoleInGroup(groupId: number)
 ***
 
-# Player:getRoleInGroup(groupId: number)
+## Player:loadCharacter()
 ***
 
-# Player:loadCharacter()
+## Player:isVerified()
 ***
 
-# Player:isVerified()
-***
-
-# Player:isFriendsWith(userId: number)
+## Player:isFriendsWith(userId: number)
 ***
 
 Let me know if you need further adjustments or additional formatting!
