@@ -91,6 +91,8 @@ Bans the player using [Roblox's ban api](https://create.roblox.com/docs/referenc
 `banDuration: number`: the ban durationn in seconds, if this is nil, its permanent (-1) `optional`
 
 `privateReason: string`: the ban reason that only the developer can see at the Ban Management Dashboard `optional`
+[How to unban a player](https://github.com/byte-studios-official/ezPlayers/wiki/Service-Methods#serviceunbanuserid-number)
+
 ***
 ## Player:Warn(kickPlayer: boolean, kickMessage: string)
 `server only`
