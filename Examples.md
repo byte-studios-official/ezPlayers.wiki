@@ -27,7 +27,7 @@ We also want coins, that save
 Then we also want some position data, that does not safe, and we want a instance of it in the player.
 
 And we want data that stores the player deaths, but we dont want to save it.
-Example how to use the .Died signal here::::::HERRRREEEE:::
+Example how to use the .Died signal [here](https://github.com/byte-studios-official/ezPlayers/wiki/Examples#editing-data)
 
 ### Create & Load Data
 ```
