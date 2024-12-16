@@ -5,6 +5,52 @@
 A developer-friendly library for extending Roblox's Players service, providing data management, moderation tools, and utilities through a simple interface.
 ***
 
-# Data Saving
+# Data
+## How Data is created,saved and modified
+Data is saved in tables, each category has its own table.
+
+Each data in a category is a metatable, with properties:
+
+`On server: {Value = dataValue,Public = publicData or false,Save = saveData or false,orderedData = orderedData or false}; `
+
+`On client: {Value = dataValue,Public = createInstance or false}; `
+
+To create Data you use the `createData` Method
+
+`local Money = Player:createData("Money",0,"Stats",false,true,false)`
+
+Money is a metatable with the properties from above.
+You dont actually need any of these properties except for `.Value`
+
+`print(Money.Value) --Output = 0`
+
+You can also do this:
+
+`print( Money() ) --Output = 0`
+
+Calling data metatables will return the Value
+
+You can also do this to change the value:
+
+`Money -= 1` or `Money.Value -= 1`
+`Money += 1` or `Money.Value += 1`
+`Money *= 2` or `Money.Value *= 2`
+`Money /= 2` or `Money.Value /= 2`
+`Money ^= 2` or `Money.Value ^= 2`
+`Money %= ...` or `Money.Value %= ...`
+`Money // 2` or `Money.Value //= 2`
+
+To compare values you HAVE TO DO this instead:
+
+`if Money.Value == 0 then ...`
+
+or
+
+`if Money() == 0 then ...`
+
+this wont work:
+`if Money == 0 then ...`
+
+
 
 # Moderation Log
