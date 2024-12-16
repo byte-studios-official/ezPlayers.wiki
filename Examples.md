@@ -1,3 +1,6 @@
+# Info
+This page is still in work, I will try to add more examples to it
+
 # Server Examples
 
 ## Detect when a player joins & leaves the game
