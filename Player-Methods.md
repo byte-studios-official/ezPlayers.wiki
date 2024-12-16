@@ -1,3 +1,37 @@
+# Data Methods
+## Player:createData(dataName: string,dataValue: any,dataCategory: string,saveData: boolean,publicData: boolean,orderedData: boolean)
+***
+## Player:getData(dataName: string,dataCategory: string)
+`dataName: string`: Name of the data
+`dataCategory: string`: The `dataCategory` where to search for the `dataName`
+***
+## Player:setData(dataName: string,newData: any,dataCategory: string)
+`dataName: string`: Name of the data to set
+
+`newData: any`: New value of the data
+
+`dataCategory: string`: Name of the category, which contains dataName.
+
+If you data is public, make sure the newData has the same type.
+Example: Your public data is a vector3, and your newData is a number - This will not work
+Example: Your public data is a vector3, and your newData is also a vector3 - This will work
+***
+## Player:removeData(dataName: string,dataCategory: string)
+`dataName: string`: Name of data to delete
+
+`dataCategory: string`: Name of the category, which contains dataName.
+
+This does NOT delete any saved data from the datastore.
+***
+## Player:loadData()
+Loads the player data.
+Call this, after you created the player data.
+This will loop trough each `dataCategory`, and load all data which has `saveData` set to `true`
+***
+## Player:saveData()
+***
+
+***
 # Moderation Methods
 ## Player:Kick(kickMessage: string,saveInModerationLog: boolean)
 `server only`
