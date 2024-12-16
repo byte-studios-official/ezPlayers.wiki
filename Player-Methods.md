@@ -1,10 +1,11 @@
-# Player:Kill()
+# Methods that interact with the Character & Humanoid
+## Player:Kill()
 Kills the Player
 ***
-# Player:Damage(Damage: number)
+## Player:Damage(Damage: number)
 Deals `Damage` to the Player
 ***
-# Player:Teleport(Target)
+## Player:Teleport(Target)
 `Target` can be: `Vector3` | `CFrame` | `playerClass`
 ***
 # Roblox Default Methods
