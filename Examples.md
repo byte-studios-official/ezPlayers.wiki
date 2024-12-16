@@ -14,4 +14,5 @@ end)
 As you can see, there is no difference between this module and the roblox player service, except for the syntax and the player parameter.
 
 Syntax: Roblox player service: `.PlayerAdded`, ezPlayers: `.playerAdded`
-Player: Roblox player service: `Player: Player`, ezPlayers: `Player: table` ([playerClass](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Class))
+
+Player Parameter: Roblox player service: `Player: Player`, ezPlayers: `Player: table` ([playerClass](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Class))
