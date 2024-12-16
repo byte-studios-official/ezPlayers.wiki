@@ -56,7 +56,7 @@ Example: Your public data is a vector3, and your newData is also a vector3 - Thi
 
 `dataCategory: string`: Name of the category, which contains dataName.
 
-`deleteSaved: boolean`: If this is set to true, saved data (if there is any) will be removed from the datastore!
+`deleteSaved: boolean`: If this is set to true, saved data (if there is any) will be removed from the datastore! `server only`
 
 ***
 ## Player:loadData()
