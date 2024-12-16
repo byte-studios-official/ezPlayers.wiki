@@ -18,6 +18,7 @@ Each data in a category is a metatable, with properties:
 `Value`: The value of the data
 
 `Public`: If true it means that there is an instance of this data in the player instance.
+A new folder named by the dataCategory, and a new Value Instance named by the dataName.
 You can find supported types in the [:createData() method](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playercreatedatadataname-stringdatavalue-anydatacategory-stringsavedata-booleancreateinstance-booleanordereddata-boolean)
 
 `Save`: if set to true the data will save
@@ -34,8 +35,6 @@ On client: `local Money = Player:createData("Money",0,"Stats",publicDataBool)`
 Money is a metatable with the properties from above.
 You dont actually need any of these properties except for `.Value`
 
-
-
 ## Read Data
 `print(Money.Value) --Output = 0`
 
@@ -44,6 +43,14 @@ You can also do this:
 `print( Money() ) --Output = 0`
 
 Calling data metatables will return the Value
+
+If you have publicData you can also access the value instance by just doing this:
+
+Money.Instance -- This is the instance (Example: IntValue or BoolValue etc.)
+
+Money.Instance.Value
+
+If you want to use it, you can use it, but its not necessary
 
 ## Edit Data
 You can also do this to change the value:
@@ -89,3 +96,8 @@ The used datastore is the `dataCategory#dataName` (`:GetOrderedDataStore(dataCat
 The used key is the `player.userId`
 
 # Moderation Log
+The moderation log shows the player's kicks, warnings & bans
+
+you can get the moderation log by using the [player:getModerationLog() method](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playergetmoderationlog)
+
+This will return a table with the Warnings (table.Warnings) ,Kicks (table.Kicks) & Bans (table.Bans)
