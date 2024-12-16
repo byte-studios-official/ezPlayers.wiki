@@ -6,7 +6,7 @@ A developer-friendly library for extending Roblox's Players service, providing d
 ***
 
 # Data
-## How Data is created,saved and modified
+## How Data is saved
 Data is saved in tables, each category has its own table.
 
 Each data in a category is a metatable, with properties:
@@ -15,6 +15,7 @@ Each data in a category is a metatable, with properties:
 
 `On client: {Value = dataValue,Public = createInstance or false}; `
 
+## Create Data
 To create Data you use the `createData` Method
 
 `local Money = Player:createData("Money",0,"Stats",false,true,false)`
@@ -22,6 +23,7 @@ To create Data you use the `createData` Method
 Money is a metatable with the properties from above.
 You dont actually need any of these properties except for `.Value`
 
+## Read Data
 `print(Money.Value) --Output = 0`
 
 You can also do this:
@@ -30,6 +32,7 @@ You can also do this:
 
 Calling data metatables will return the Value
 
+## Edit Data
 You can also do this to change the value:
 
 `Money -= 1` or `Money.Value -= 1`
