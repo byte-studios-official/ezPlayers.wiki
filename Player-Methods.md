@@ -1,5 +1,5 @@
 # Data Methods
-## Player:createData(dataName: string,dataValue: any,dataCategory: string,saveData: boolean,publicData: boolean,orderedData: boolean)
+## Player:createData(dataName: string,dataValue: any,dataCategory: string,saveData: boolean,createInstance: boolean,orderedData: boolean)
 `server only`
 
 `dataName: string`: Name of the data to create
