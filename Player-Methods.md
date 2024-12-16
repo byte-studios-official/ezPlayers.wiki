@@ -51,12 +51,13 @@ Example: Your public data is a vector3, and your newData is a number - This will
 
 Example: Your public data is a vector3, and your newData is also a vector3 - This will work
 ***
-## Player:removeData(dataName: string,dataCategory: string)
+## Player:removeData(dataName: string,dataCategory: string,deleteSaved: boolean)
 `dataName: string`: Name of data to delete
 
 `dataCategory: string`: Name of the category, which contains dataName.
 
-This does NOT delete any saved data from the datastore.
+`deleteSaved: boolean`: If this is set to true, saved data (if there is any) will be removed from the datastore!
+
 ***
 ## Player:loadData()
 `server only`
