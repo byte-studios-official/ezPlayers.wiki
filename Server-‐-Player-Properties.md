@@ -46,6 +46,3 @@ A container object that holds a player's inventory
 ***
 # Player.Data
 A table with the player's data
-***
-# Player.lastAutoSave
-number
