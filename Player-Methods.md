@@ -25,7 +25,7 @@ Other data types will not work with if this parameter is set to true!
 This will only work if `saveData` is set to true.
 The data will save normal, but will **ALSO SAFE IN AN EXTRA ORDERED DATASTORE**
 
-[Read about data saving here](https://github.com/byte-studios-official/ezPlayers/wiki#data-saving)
+[Read about data saving here](https://github.com/byte-studios-official/ezPlayers/wiki/Data)
 ***
 ## Player:getData(dataName: string,dataCategory: string)
 `dataName: string`: Name of the data
