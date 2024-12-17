@@ -67,6 +67,8 @@ or
 this wont work:
 `if Money == 0 then ...`
 
+For Data with Instances: You should not try to edit the .Value property of the Instance object. Instead edit it for the Data directly (data table)
+
 ## Loading Data
 This has to be done on server.
 use the [player:loadData()](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playerloaddata) method, to load the player data.
