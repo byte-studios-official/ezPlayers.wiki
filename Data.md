@@ -95,3 +95,6 @@ Example: if you create data with the name "testData" in a category called "testC
 
 You can remove this by yourself using [:RemoveAsync()](https://create.roblox.com/docs/reference/engine/classes/GlobalDataStore#RemoveAsync).
 Or use [player:RemoveData()](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playerremovedatadataname-stringdatacategory-stringdeletesaved-boolean)
+
+## Important
+It takes some time until the data values update sometimes, this can be an issue if using data instances too, make sure you wait some time (1 second should be enough) 
