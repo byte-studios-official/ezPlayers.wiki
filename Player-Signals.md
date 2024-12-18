@@ -1,6 +1,3 @@
-# Player.teamChanged
-Fires when the player Team changes
-***
 # Player.characterAppearanceLoaded
 This event fires when the full appearance of a [Player.Character](https://create.roblox.com/docs/reference/engine/classes/Player#Character) has been inserted.
 ***
