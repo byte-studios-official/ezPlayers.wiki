@@ -106,7 +106,7 @@ end
 ### Saving Data
 Data does automaticly safe when the player leaves, but you can also use [player:saveData()](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playersavedata) to save it
 
-### Saving Vector3
+### Saving Vector3, CFrame, Colors
 `local somePosition = Player:createData("somePosi",Vector3.new(),"Stats",true,true,false);` <- This will not work because you cant store Vector3 Values inside a datastore.
 To make it work you have to convert it into a table.
 ```
