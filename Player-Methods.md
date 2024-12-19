@@ -134,6 +134,9 @@ If Duration is nil, the lib will set the number to -1, this means the player wil
 
 Freezing the player will set the `.isFrozen` property to `true` - Unfreeze or Death/Respawn will set the property to `false`
 ***
+## Player:Unfreeze()
+This will unfreeze the player, and set the `.isFrozen` property to `false`
+***
 # Other Methods
 ## Player:getPing()
 Returns the isolated network latency of the [Player](https://create.roblox.com/docs/reference/engine/classes/Player) in seconds.
