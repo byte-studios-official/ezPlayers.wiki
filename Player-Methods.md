@@ -96,6 +96,8 @@ Bans the player using [Roblox's ban api](https://create.roblox.com/docs/referenc
 
 `privateReason: string`: the ban reason that only the developer can see at the Ban Management Dashboard `optional`
 
+Instead of typing the seconds in by yourself you can use this: [banDurations](https://github.com/byte-studios-official/ezPlayers/wiki/Service-Properties#servicemoderationbanduration-table)
+
 [How to unban a player](https://github.com/byte-studios-official/ezPlayers/wiki/Service-Methods#serviceunbanuserid-number)
 
 ***
