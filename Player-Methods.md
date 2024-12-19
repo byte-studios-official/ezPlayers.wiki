@@ -132,10 +132,10 @@ If Duration is set to a negative number ( `< 0` ) then this means the player wil
 
 If Duration is nil, the lib will set the number to -1, this means the player will not unfreeze until death/respawn or until the :Unfreeze() Method is called.
 
-Freezing the player will set the `.isFrozen` property to `true` - Unfreeze or Death/Respawn will set the property to `false`
+Freezing the player will set the [isFrozen](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Properties#playerisfrozen) property to `true` - Unfreeze or Death/Respawn will set the property to `false`
 ***
 ## Player:Unfreeze()
-This will unfreeze the player, and set the `.isFrozen` property to `false`
+This will unfreeze the player, and set the [isFrozen](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Properties#playerisfrozen) property to `false`
 ***
 # Other Methods
 ## Player:getPing()
