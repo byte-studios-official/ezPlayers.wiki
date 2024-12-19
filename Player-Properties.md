@@ -19,6 +19,18 @@ A [Model](https://create.roblox.com/docs/reference/engine/classes/Model) control
 
 The player's [Humanoid](https://create.roblox.com/docs/reference/engine/classes/Humanoid) Health
 ***
+# Player.walkSpeed
+Humanoid WalkSpeed
+***
+# Player.jumpHeight
+Humanoid JumpHeight
+***
+# Player.jumpPower
+Humanoid JumpPower
+***
+# Player.isFrozen
+True if the player was frozen with the [:Freeze()](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playerfreezeduration-number) Method, false if player is not frozen or the [:Unfreeze()](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playerunfreeze) Method was called
+***
 # Player.followUserId
 Describes the user ID of the player who was followed into a game by a player.
 ***
