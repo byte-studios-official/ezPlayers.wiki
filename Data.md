@@ -92,6 +92,7 @@ The used key is the `player.userId`
 
 ## Data Changed Signal
 You can detect if data has changed using `Data.Changed:Connect(function(newValue,oldValue) end)`
+You can also wait until data has changed using `Data.Changed:Wait()` <- Yield
 
 ## Data Issues
 Example: if you create data with the name "testData" in a category called "testCategory", and its a vector3 and you save it, and later replace it with a different type, for example a number, this will cause problems, you have to remove the data from the datastore first!
