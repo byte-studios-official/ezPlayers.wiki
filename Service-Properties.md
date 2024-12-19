@@ -1,3 +1,10 @@
+# Service.Moderation (table)
+Table that contains "banDuration"
+***
+# Service.Moderation.banDuration (table)
+Table format = {1 day = number, 1 week = number etc.}
+Useful for player:Ban(), instead of typing the seconds by yourself, you can use this :)
+***
 # Service.maxPlayers (number)
 The maximum number of players that can be in a server.
 ***
