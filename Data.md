@@ -90,6 +90,9 @@ Keep in mind that if you set the `orderedData` boolean at data creation to true,
 The used datastore is the `dataCategory#dataName` (`:GetOrderedDataStore(dataCategory.."#"..dataName) `)
 The used key is the `player.userId`
 
+## Data Changed Signal
+You can detect if data has changed using `Data.Changed:Connect(function(newValue,oldValue) end)`
+
 ## Data Issues
 Example: if you create data with the name "testData" in a category called "testCategory", and its a vector3 and you save it, and later replace it with a different type, for example a number, this will cause problems, you have to remove the data from the datastore first!
 
