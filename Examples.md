@@ -104,21 +104,10 @@ end
 ```
 
 ### Saving Data
-Data does automaticly safe when the player leaves, but you can also use [player:saveData()](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playersavedata) to save it
+Data does automaticly safe when the player leaves, but you can also use [player:saveData()](https://github.com/byte-studios-official/ezPlayers/wiki/Player-Methods#playersavedata) to save it.
 
-### Saving Vector3, CFrame, Colors
-`local somePosition = Player:createData("somePosi",Vector3.new(),"Stats",true,true,false);` <- This will not work because you cant store Vector3 Values inside a datastore.
-To make it work you have to convert it into a table.
-```
-local myPosition = Vector3.new(5,15,9)
-local somePosition = Player:createData("somePosi",{X = myPosition.X,Y = myPosition.Y,Z = myPosition.Z},"Stats",true,false,false)
-```
-If you want to make a instance of it you have to create data again:
-```
-local myPosition = Vector3.new(5,15,9)
-local somePosition = Player:createData("somePosi",{X = myPosition.X,Y = myPosition.Y,Z = myPosition.Z},"Stats",true,false,false)
-local somePosi = Player:createData("newPos",Vector3.new(somePosition().X,somePosition().Y,somePosition().Z),"Stats",false,true,false);
-```
+You can save this data types: `Tables,Strings,Numbers,Booleans,Color3,CFrame,Vector3`
+
 
 ## Converting a Player instance into a ezPlayers player class
 Just in case you have a player instance (`Player: Player`) you can convert the instance into an ezPlayers player class using the service method [:getPlayerClass(Player: Player)](https://github.com/byte-studios-official/ezPlayers/wiki/Service-Methods#servicegetplayerclassplayer-player)
