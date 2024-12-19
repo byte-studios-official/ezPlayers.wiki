@@ -27,10 +27,12 @@ The data will save normal, but will **ALSO SAFE IN AN EXTRA ORDERED DATASTORE**
 
 [Read about data saving here](https://github.com/byte-studios-official/ezPlayers/wiki/Data)
 ***
-## Player:getData(dataName: string,dataCategory: string)
+## Player:getData(dataName: string,dataCategory: string, requestOnServer: boolean)
 `dataName: string`: Name of the data
 
 `dataCategory: string`: The `dataCategory` where to search for the `dataName`
+
+`requestOnServer: boolean`: **Only available for** `CLIENT`, if true, it wont search local client data, it will send a request to the server to get the data, and will wait for a response (`false` = no data found or `table` data content), note that this will return the server data format which, but it wont have an effect on your data
 
 ***
 ## Player:createData(dataName: string,dataValue: any,dataCategory: string,publicData: boolean)
