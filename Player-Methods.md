@@ -125,6 +125,15 @@ Deals `Damage` to the Player
 ## Player:Teleport(Target)
 `Target` can be: `Vector3` | `CFrame` | `playerClass`
 ***
+## Player:Freeze(Duration: number)
+`Duration: number` can be nil - this is the amount of seconds the player will be frozen until being unfrozen again
+
+If Duration is set to a negative number ( `< 0` ) then this means the player will not unfreeze until death/respawn or until the :Unfreeze() Method is called.
+
+If Duration is nil, the lib will set the number to -1, this means the player will not unfreeze until death/respawn or until the :Unfreeze() Method is called.
+
+Freezing the player will set the `.isFrozen` property to `true` - Unfreeze or Death/Respawn will set the property to `false`
+***
 # Other Methods
 ## Player:getPing()
 Returns the isolated network latency of the [Player](https://create.roblox.com/docs/reference/engine/classes/Player) in seconds.
